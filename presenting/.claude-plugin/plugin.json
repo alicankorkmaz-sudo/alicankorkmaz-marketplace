@@ -1,7 +1,7 @@
 {
   "name": "presenting",
-  "version": "0.1.0",
-  "description": "talk-studio: a stateful workspace for preparing a talk across many sessions. Builds a graded research knowledge base the user can question, records decisions from the idea exchange, and distils it into a narrative flow document: per section the minutes, purpose, what is said with background, slide content, conversation question and bridge.",
+  "version": "0.2.0",
+  "description": "talk-studio: prepare a talk with research behind it, across sessions. A graded knowledge base you can question, a decisions log, and a flow document in performance order where every claim is traceable and every invented example is marked.",
   "author": {
     "name": "Alican Korkmaz",
     "url": "https://github.com/alicankorkmaz-sudo"

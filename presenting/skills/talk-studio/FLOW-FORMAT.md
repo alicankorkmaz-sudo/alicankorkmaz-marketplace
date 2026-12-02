@@ -1,6 +1,8 @@
 # FLOW.md Format
 
-`FLOW.md` is the plan of the talk in the order it will be performed. The speaker reads it to imagine themselves on stage and to prepare; they do not read from it on stage. Every fact in it comes from `FACTS.md`.
+**Who reads it:** the speaker, before the talk, to rehearse it in their head and to check that they can stand behind every sentence. They do not read from it on stage. A later session reads it to continue the work.
+
+That reader decides the shape: the talk in performance order, in the speaker's voice, with every claim traceable to `FACTS.md` and everything you invented marked as yours.
 
 ## Structure
 
@@ -11,27 +13,25 @@
 Details and sources: `FACTS.md`, `research/`.
 
 **Duration:** {minutes} · **Tone:** {from BRIEF} · **Purpose:** {from BRIEF}
-**Spine:** {The one story that opens and closes the talk, and where the thesis is said.}
-**Rhythm:** story/question → one idea → at most one piece of evidence → conversation → bridge.
+**Spine:** {The story that opens and closes the talk, and where the thesis is said.}
 
 ---
 
 ## {N}. {Section title} ({start}–{end} min)
 
-**What we are doing:** {One sentence: the purpose of this section in the arc.}
+**What we are doing:** {One sentence: why this section sits here in the arc.}
 
-**Opening:** {How the section opens: a story, a show of hands, a question, a callback.}
+**Opening:** {How it opens: a story, a show of hands, a question, a callback.}
 
 **What is said:**
 - {The idea, in the speaker's voice, in the order it unfolds.}
-- **{Name of a study, organisation or person}:** {One-line background: who or what, and why credible.}
-  {What they found or said, with the number or quote from FACTS.md.}
-- **To be fair:** {The limits of the finding, when it has any.}
-- {Examples, a worked illustration, a short code or format sample when the audience needs to see the shape of something.}
+- **{Study, organisation or person}:** {Who or what they are, and why credible.} {What they found or said.} [F0xx]
+- **To be fair:** {The limits of that finding, when it has any.}
+- **Illustrative:** {An example, scenario or sample you made up to show the shape of something.}
 
-**Slide {k}, {short name}:** {Exactly what the slide shows: chart type and values, the quote with attribution, the diagram. Source line. "Illustrative" if anonymised.}
+**Slide {k}, {short name}:** {Exactly what the slide shows: chart type and values, the quote with attribution, the diagram. Source line. "Illustrative" if anonymised or invented.}
 
-**Conversation:** "{The question to the room.}" → {What to do with the answers: note them, come back to them in section X.}
+**Conversation:** "{The question to the room.}" → {What to do with the answers.}
 
 **Bridge:** "{The sentence that carries the room into the next section.}"
 
@@ -39,9 +39,9 @@ Details and sources: `FACTS.md`, `research/`.
 
 ## Closing ({start}–{end} min)
 
-{Callback to the opening story ("how would I do it today?"), the takeaways as concrete steps, then the thesis said once, alone.}
+{Back to the opening story ("how would I do it today?"), the takeaways as concrete steps, then the thesis, said once.}
 
-**Slide {k}:** {Thesis only.}
+**Slide {k}:** {The thesis only.}
 
 ## Open conversation ({start}–{end} min)
 
@@ -53,7 +53,7 @@ Details and sources: `FACTS.md`, `research/`.
 
 | Question | Short answer | Details |
 |---|---|---|
-| {Likely question} | {Two or three sentences, with the number if one is needed} | {research/NNNN or FACTS id} |
+| {Likely question} | {Two or three sentences, with the number if needed} | {research/NNNN or F0xx} |
 
 ## Slides ({count})
 
@@ -61,8 +61,8 @@ Details and sources: `FACTS.md`, `research/`.
 
 ## Time flexibility
 
-- Buffer: {minutes} for interruptions and conversation.
-- If time runs short: {which section shrinks first, then which item is cut}.
+- Buffer: {minutes}.
+- If time runs short: {which section shrinks first, then which item goes}.
 - Do not cut: {the heart-of-the-conversation section}.
 
 ## Revisions
@@ -72,11 +72,12 @@ Details and sources: `FACTS.md`, `research/`.
 
 ## Rules
 
-- **Order of performance, not topic grouping.** Each section exists because of where it sits in the arc.
-- **Every section has all six blocks** (what we are doing, opening, what is said, slide, conversation, bridge). Opening and closing sections may drop the slide or the conversation; say so.
-- **Background for every name.** No study, organisation or person appears without a line saying who or what they are.
-- **Numbers only from `FACTS.md`,** with their confidence respected: vendor data as signal, contested incidents as "reported".
-- **The thesis appears once,** in the closing, unless the brief asks for a statement up front (some high-stakes formats do; record that in `DECISIONS.md`).
-- **One heart.** Mark one conversation as the main one and protect it in *Time flexibility*.
-- **High-stakes talks** add, per section, a *Rehearsal* line (what to practise, the transition to land, the likely interruption) and an objection map after *If asked*.
+- **Performance order.** Each section exists because of where it sits in the arc. Grouping by topic gives the speaker a briefing they cannot perform.
+- **Blocks carry something or go.** The six section blocks are the usual shape, not a quota. When one has nothing to carry (no slide, no natural question), drop it and write one line saying why, so the speaker knows it was a choice and not a gap.
+- **Traceable claims.** Every number, quote and incident comes from `FACTS.md`, with its ID in brackets and its grade respected: vendor data as signal, contested incidents as "reported". The ID costs the speaker nothing on read-through and lets them check a claim before saying it.
+- **Background for every name.** A study, an organisation or a person never appears without one line on who or what they are.
+- **Your inventions are marked.** An example, scenario, analogy or sample artefact you made up sits under *Illustrative*. Unmarked, it reads as a real case, and the speaker may retell it as one.
+- **The thesis appears once,** in the closing, unless the brief asks for it up front (some high-stakes formats do; record that in `DECISIONS.md`). A short signpost of where the talk goes is fine.
+- **One heart.** One conversation is marked as the main one and protected in *Time flexibility*.
+- **High-stakes talks** add a *Rehearsal* line per section (what to practise, the transition to land, the likely interruption) and an objection map after *If asked*.
 - **Confidential material** is anonymised in the slide description and marked illustrative.

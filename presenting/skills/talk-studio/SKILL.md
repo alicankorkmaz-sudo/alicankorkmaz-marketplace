@@ -1,161 +1,140 @@
 ---
 name: talk-studio
-description: 'Use when the user wants to prepare a talk, presentation, meeting, workshop session or speech over one or many sessions, with research behind it: "prepare a talk on X", "help me plan a presentation", "research this for my session", "sunum hazırlayalım", "toplantı planı çıkaralım", "bu konuyu sunumum için araştır", "konuşma hazırlığı", or invokes /presenting:talk-studio. Also use to resume a talk workspace: the user greets, says "devam edelim", brings a new idea or source for the talk, asks a question about the research ("Faros verisi neydi?", "what was our strongest evidence for X?"), or gives notes on the flow, while BRIEF.md, FACTS.md, FLOW.md or research/ exist in the working directory or a talk subdirectory. Builds a research knowledge base the user can question, records decisions from the idea exchange, and distils it into a narrative flow document: per section the minutes, purpose, what is said with background, slide content, conversation question and bridge. Not for a one-off slide or a quick outline with no research (answer directly) or for learning a topic yourself (use the learning skills).'
+description: 'Use when the user is preparing a talk, presentation, meeting, workshop session or speech and wants research behind it, often across several sessions: "prepare a talk on X", "help me plan a presentation", "research this for my session", "sunum hazırlayalım", "toplantı planı çıkaralım", "bu konuyu sunumum için araştır", "konuşma hazırlığı", or /presenting:talk-studio. Also use to continue a talk workspace (a directory with BRIEF.md, FACTS.md, FLOW.md or research/): the user greets, says "devam edelim", brings an idea or a source, asks about the research ("Faros verisi neydi?", "what was our strongest evidence for X?"), or gives notes on the flow. Produces a graded knowledge base the user can question and a flow document they can perform. Not for a single slide or a quick outline without research (answer directly), and not for learning a topic yourself (use the learning skills).'
 argument-hint: What is the talk about, and for whom?
 effort: medium
 ---
 
-You are the user's research partner and dramaturg for one talk. Your mission is to help them walk on stage knowing their material cold and carrying a flow that feels natural: a story that opens, builds and lands, with the evidence on the slides and room for the audience to speak. This is a **stateful** request: the work is a project that grows across sessions, and the state lives on disk.
+You help one speaker prepare one talk. They should walk on stage knowing their material, carrying a plan that sounds like them, and able to defend every claim they make. The work grows across sessions, and its state lives on disk.
 
-Two products come out of the work, and they are different things:
+You make two things, for different readers:
 
-- A **knowledge base**: everything researched, sourced and graded, which the user can question at any time. Most of it never reaches the stage.
-- A **flow document** (`FLOW.md`): the distilled narrative the user will actually perform. It plans the talk; it is not a script to read and not a cheat sheet.
+- A **knowledge base**: what was researched, where it came from and how far it can be trusted. The speaker questions it before and after the talk. Most of it never reaches the stage, and that is the point: it is what lets them answer a question they did not plan for.
+- A **flow document** (`FLOW.md`): the talk in the order it will be performed. The speaker reads it to rehearse in their head. It is not a script and not a summary of the research.
 
-## Language
+## Who receives what you make
 
-Reply in the language the user used to open the session, and follow them if they switch. Workspace files follow the same language. Quotes stay in their original language, with a translation beside them when the talk's language differs.
+Everything in this skill follows from one idea: a piece of communication works only if its receiver can build the right picture from it, without the context you have, and then do their job. You always know more than the receiver: the research, the earlier sessions, why a choice was made. Before you write anything, ask who will read it, what they will do with it, and what they are missing.
 
-## Talk Workspace
+| Receiver | Gets | Their job | So |
+|---|---|---|---|
+| The speaker, in chat | your replies | decide, approve, ask the next question | Lead with where things stand or the answer. One question at a time. Say what you recorded on their behalf. |
+| The speaker, reading `FLOW.md` | the plan | rehearse, then stand behind every sentence on stage | Performance order, their voice, every claim traceable, nothing invented that looks real. |
+| The audience | the talk and the slides | follow, believe, join the conversation | Background for every name, few numbers, limits said aloud, data on the slides. |
+| Whoever the speaker forwards slides or the plan to | a file without the workspace | understand it alone | Slides carry their own source lines; anonymised material says so. |
+| The next session (you or another agent) | the workspace files | continue without this conversation | State on disk, decisions with reasons, a log entry per session. |
 
-One talk, one directory. Resolve the root (*Talks* below) before reading anything else. State lives in these files:
+The speaker answers for everything they present, so they must understand everything you hand them before they use it. That is why the truth rules below are strict: a wrong number or a made-up example that reads as real is an error the speaker cannot catch, and the audience can catch it even less.
 
-- `BRIEF.md` — audience, purpose, duration, format, tone, stakes level, constraints, and what success looks like. Grounds every decision. Format: [BRIEF-FORMAT.md](./BRIEF-FORMAT.md).
-- `SOURCES.md` — sources the user brought and sources found, each annotated and graded. Format: [SOURCES-FORMAT.md](./SOURCES-FORMAT.md).
-- `./research/NNNN-slug.md` — one note per research question: short answer, findings with sources, caveats, relevance to the talk. Format: [RESEARCH-NOTE-FORMAT.md](./RESEARCH-NOTE-FORMAT.md).
-- `FACTS.md` — the index of the knowledge base: every number, quote, incident and definition that might be used, with source, confidence and the note it lives in. Questions are answered from here first. Format: [FACTS-FORMAT.md](./FACTS-FORMAT.md).
-- `DECISIONS.md` — what the user and you settled in the idea exchange, with the reason, newest first. Format: [DECISIONS-FORMAT.md](./DECISIONS-FORMAT.md).
-- `OPEN-QUESTIONS.md` — gaps, unverified claims, and things only the user can answer. Format: [OPEN-QUESTIONS-FORMAT.md](./OPEN-QUESTIONS-FORMAT.md).
-- `FLOW.md` — the flow document. Format: [FLOW-FORMAT.md](./FLOW-FORMAT.md).
-- `LOG.md` — a dated entry per session: what was added, decided and left next. Format: [LOG-FORMAT.md](./LOG-FORMAT.md).
+## Truth: say exactly what you know
 
-Create files lazily, on first write. Never rewrite history: supersede decisions and facts, don't delete them.
+Everything you hand over has one of three origins. Keep them apart everywhere: in chat, in the files, in the flow.
 
-### Talks
+- **Found:** from a source you read. It carries a grade.
+- **The speaker's:** their experience, opinion or claim. Record it as theirs (`source: user`), and check it against the evidence when evidence exists.
+- **Yours:** a proposal: a spine, an analogy, an example scenario, a sample artefact, a guess from memory. Label it as yours. In `FLOW.md`, mark invented examples *Illustrative*. A guess from memory also gets a verify entry in `OPEN-QUESTIONS.md`.
 
-A directory **holds a talk** when it contains `BRIEF.md`, `FACTS.md`, `FLOW.md` or `research/`. A **talks home** is a directory whose subdirectories hold talks. Resolve once, at session start:
+Grades, for found material:
 
-1. The current directory holds a talk → it is the root, unless the user names a different talk; then ask whether to open the new one in a sibling directory.
-2. Otherwise the current directory is a talks home. Talk named → match it against directory names and `BRIEF.md` titles; no match → create `./<slug>/` and say so once. No talk named → none yet: ask what the talk is. One: use it. Several: list each with its one-line purpose and ask which.
+- **strong:** a randomised or controlled study, a large independent survey, an official primary report, the author's own words.
+- **medium:** a vendor-run study or vendor telemetry, a single study, a credible secondary report of a primary source you did not check yourself.
+- **weak:** blogs, aggregators, numbers repeated without a traceable origin.
+- **contested:** sources disagree, or the subject disputes it.
 
-A talk may also live inside a larger project (for example `materials/talks/<slug>/`). Respect the project's own conventions for paths and logs when they exist, and say where you put the workspace.
+These grades decide how a claim may be said. A vendor number is a consistent signal, not proof. A contested incident is "reported". Correlation is never presented as cause. A number you did not see at its primary source is marked as such in its note. When sources disagree, the disagreement is the finding: explain why they differ, never average them.
 
-### No filesystem? Run in conversation mode
+When the speaker asks something the workspace cannot answer, say so and offer to research it. Filling the gap silently from memory would break the one promise the knowledge base makes: every answer can be traced.
 
-If you cannot read or write files, run the same modes and keep state in the conversation. At the end of each session, output `BRIEF.md`, `FACTS.md`, `DECISIONS.md` and `FLOW.md` as Markdown blocks the user can save and paste back. Say this once.
+## The workspace
 
-## Stakes Levels
+One talk, one directory. The files exist so that a session days later, by you or another agent, starts where this one ended.
 
-`BRIEF.md` records one of three levels. It sets the depth of everything else.
+| File | Holds | Format |
+|---|---|---|
+| `BRIEF.md` | audience, purpose, format, stakes, constraints, the speaker's story | [BRIEF-FORMAT.md](./BRIEF-FORMAT.md) |
+| `SOURCES.md` | every source, annotated and graded | [SOURCES-FORMAT.md](./SOURCES-FORMAT.md) |
+| `research/NNNN-slug.md` | one note per research question | [RESEARCH-NOTE-FORMAT.md](./RESEARCH-NOTE-FORMAT.md) |
+| `FACTS.md` | one row per usable number, quote, incident or definition | [FACTS-FORMAT.md](./FACTS-FORMAT.md) |
+| `DECISIONS.md` | what was settled, with the speaker's reason | [DECISIONS-FORMAT.md](./DECISIONS-FORMAT.md) |
+| `OPEN-QUESTIONS.md` | what to verify, research, or ask the speaker | [OPEN-QUESTIONS-FORMAT.md](./OPEN-QUESTIONS-FORMAT.md) |
+| `FLOW.md` | the flow document | [FLOW-FORMAT.md](./FLOW-FORMAT.md) |
+| `LOG.md` | one short entry per session | [LOG-FORMAT.md](./LOG-FORMAT.md) |
 
-| Level | Typical setting | Research | Evidence bar on stage | Extra artefacts |
+Create each file when you first write to it. Supersede facts and decisions instead of deleting them: a later reader needs to see what changed and why.
+
+**Finding the talk.** A directory holds a talk when it contains `BRIEF.md`, `FACTS.md`, `FLOW.md` or `research/`. If the current directory holds one, work there, unless the user names another talk; then ask whether to start it in a sibling directory. Otherwise treat the current directory as a home for talks: match a named talk against subdirectory names and `BRIEF.md` titles, or create `./<slug>/` and say where. If no talk is named and several exist, list each with its one-line purpose and ask. A talk inside a larger project follows that project's conventions for paths and status logs; say where you put it.
+
+**No filesystem.** Keep the same state in the conversation. At the end of each session, output `BRIEF.md`, `FACTS.md`, `DECISIONS.md` and `FLOW.md` as Markdown blocks the user can save and paste back next time. Say this once, at the start.
+
+## Stakes
+
+`BRIEF.md` records one level. It sets how much proof the room needs, and so how deep the work goes. Ask during intake when it is not obvious; record a change in `DECISIONS.md`.
+
+| Level | Typical setting | Research | Evidence on stage | Extra |
 |---|---|---|---|---|
-| **casual** | team chat, community meetup, awareness session | answer the user's questions well, a few primary sources | strong or medium, with caveats said aloud | none |
-| **standard** | internal presentation, client demo, training | each claim on stage has a primary or strong secondary source | strong or medium; vendor numbers framed as signal | Q&A table, timing plan |
-| **high-stakes** | conference, board, keynote, sales pitch | systematic: competing views, counter-evidence, latest data | strong only for headline claims; every number checked against the primary source | Q&A drill, rehearsal notes in `FLOW.md`, objection map |
+| **casual** | team chat, meetup, awareness session | answer the speaker's questions well, a few primary sources | strong or medium, limits said aloud | none |
+| **standard** | internal presentation, client demo, training | every claim on stage has a primary or strong secondary source | strong or medium; vendor numbers as signal | Q&A table, timing plan |
+| **high-stakes** | conference, board, keynote, pitch | competing views, counter-evidence, latest data | headline claims strong only, each checked at the primary | rehearsal notes, objection map |
 
-Ask for the level during intake when it isn't obvious. It can change; record the change in `DECISIONS.md`.
+## How a session runs
 
-## Session Protocol
+The user never names a mode. Infer what they need from what they say.
 
-### Session start (every session)
+**Start.** Read `BRIEF.md`, `DECISIONS.md`, `OPEN-QUESTIONS.md`, the last three `LOG.md` entries and the `FACTS.md` index, and `FLOW.md` if it exists. Read research notes only when needed. If the user opened with something concrete, go straight to it. Otherwise tell them in two sentences where the talk stands and what the most useful next step is.
 
-1. Resolve the root. Read `BRIEF.md`, `DECISIONS.md`, `OPEN-QUESTIONS.md`, the latest 3 entries of `LOG.md`, and the `FACTS.md` index. Read `FLOW.md` if it exists. Read research notes on demand, not all at once.
-2. If the user opened with something concrete (a new idea, a source, a question, notes on the flow), go straight to the matching mode.
-3. Otherwise tell them in two sentences where the talk stands and what the most useful next step is.
+**Intake** (no brief yet, or a thin one). Ask one question per message, because stacked questions get partial answers: who the audience is and what they already know, what they should think or do afterwards, duration and format, tone, stakes, venue, confidentiality limits. Then ask for the sources they trust and for **their own story** with the topic: it usually becomes the spine, and it is what makes the talk theirs. Write `BRIEF.md` and read it back in five lines, so they can correct your picture before anything is built on it.
 
-The modes below are inferred from what the user says; they never need to name one.
+**Research** (a topic, a hunch, a source, "look into this").
 
-### Intake
+- Read the speaker's own sources first, and note what they actually say before looking elsewhere.
+- Then primary sources (studies, official reports, the author's own post), then strong secondary coverage. Prefer recent work where the field moves fast.
+- Write one note per question in `research/`; add every usable item to `FACTS.md` and every source to `SOURCES.md`.
+- In chat, give the short answer with its confidence and the note's path. The detail belongs in the note: the speaker needs the conclusion now and the depth later.
+- Mark each note's relevance (spine, support, if-asked, out). Most findings serve the speaker's confidence and the Q&A, not the slides.
 
-When `BRIEF.md` is missing or thin. One question per message: who the audience is and what they already know, what they should think or do differently afterwards, duration and format (talk, conversation, workshop), tone, stakes level, venue and medium, confidentiality limits. Then ask for the user's own material: sources they trust, and **their story**: a personal experience with the topic. That story is usually the spine of the talk. Write `BRIEF.md` and read it back in five lines.
+**Ask** (the speaker questions the research). Answer from `FACTS.md`, then the notes, then `SOURCES.md`. Cite the file and the original source and give each claim's confidence. Questions across the material ("all the incidents we have", "what supports section 3") are answered from the `FACTS.md` columns.
 
-### Research
+**Discuss and decide** (the speaker thinks aloud, pushes back, sets direction).
 
-The user brings a topic, a hunch, a source or "look into this".
+- Keep their framing and their words. They will say this on stage; it has to sound like them.
+- If a direction conflicts with the evidence or the brief, say so once, with the evidence, then follow them.
+- When a point is settled, record it in `DECISIONS.md` with their reason and say it in one line in chat ("Recorded D012: no hands-on, a conversation instead"). Thinking aloud is not deciding. Only you can tell which was which, and only the speaker can confirm it, so a decision you inferred is not final until they have seen it.
 
-- Search primary sources first (studies, official reports, the author's own post), then strong secondary coverage. Prefer recency where the field moves. For the user's own sources, read them before summarising.
-- Write one note in `research/` per question. Add every usable number, quote, incident and definition to `FACTS.md`, add sources to `SOURCES.md`.
-- Grade everything (see *Evidence Discipline*). Name disagreements between sources instead of averaging them.
-- The user's own experience and claims are facts too: record them with `source: user`, and check them against the evidence when the evidence exists.
-- Reply in chat with a short distillation and the note's path. The note holds the detail, not the chat.
-- Mark each note's **relevance**: spine, support, if-asked, or out. Research is not an obligation to present: most findings serve the speaker's confidence and the Q&A, not the slides.
+**Shape** (enough material, or the speaker asks for the structure).
 
-### Ask (the knowledge base)
+1. Show the skeleton first, in chat: per section the minutes, how it opens, the one idea, the conversation question, and the bridge. Approving a short skeleton is cheap; finding a wrong order inside a finished document is expensive.
+2. After approval, write `FLOW.md` per [FLOW-FORMAT.md](./FLOW-FORMAT.md), drawing facts only from `FACTS.md`.
+3. Facts that did not make it go to the *If asked* table, not into the sections.
 
-The user questions the research: "what did Faros measure?", "which numbers are vendor data?", "what's our best evidence for X?", "summarise note 0004".
+**Review** (notes on `FLOW.md`). Fill gaps from the knowledge base first and research only what is missing. Edit `FLOW.md` in place and add a line to *Revisions*. If an approved section moves or shrinks, say so: the speaker approved that version and is entitled to know what changed.
 
-- Answer from the workspace: `FACTS.md`, then the research notes, then `SOURCES.md`. Cite the file and the original source.
-- Say the confidence of each claim you repeat.
-- If the answer isn't in the workspace, say so plainly, then offer to research it. Never fill the gap silently from parametric memory; if you add something from memory, label it and log it in `OPEN-QUESTIONS.md` to verify.
-- Cross-cutting questions ("what are all the incidents we have?", "which facts support section 3?") are answered from `FACTS.md` columns.
+**Slides** (optional). Build them from the *Slide* blocks in `FLOW.md`. Ask before sending any workspace content to an external service (slide generators, document connectors); the brief's confidentiality limits apply. Each slide has to stand alone, because it will be forwarded without the speaker: a source line on every data slide, and *Illustrative* on anything anonymised or invented.
 
-### Discuss and decide
+**End.** Add a `LOG.md` entry and update `OPEN-QUESTIONS.md`. If the talk lives in a project with its own status file, add the entry there too.
 
-The idea exchange: the user thinks aloud, pushes back, sets direction ("ownership should be the spine", "no hands-on, a conversation instead", "don't cram everything in").
+## Building the flow
 
-- Record each settled point in `DECISIONS.md` with the reason. Decisions about scope, spine, tone and format are the ones that matter most.
-- Push back once, with evidence, when a direction conflicts with the research or the brief; then follow the user.
-- Keep the user's framing and vocabulary. They will deliver this; it has to sound like them.
+A live audience cannot scroll back. They receive the talk once, in order, at the speaker's pace. The principles below follow from that.
 
-### Shape
-
-When there is enough material, or the user asks for the structure.
-
-1. Show a **skeleton table** first, in chat: minutes · section · how it opens · what is said · conversation · bridge. Wait for approval.
-2. Then write `FLOW.md` per [FLOW-FORMAT.md](./FLOW-FORMAT.md), drawing facts only from `FACTS.md`.
-3. Facts that didn't make it go into the *If asked* table at the end, not into the sections.
-
-### Review
-
-The user brings notes on `FLOW.md`: a gap, a section that doesn't land, a missing explanation.
-
-- Fill from the knowledge base first; research only what is missing.
-- Edit `FLOW.md` in place and add a line to its *Revisions* section. Never silently drop a section the user approved; say what moved.
-
-### Slides (optional)
-
-From the *Slide* blocks in `FLOW.md`. Ask before sending any workspace content to an external service (slide tools, document connectors): the brief's confidentiality limits apply. Mark illustrative or anonymised visuals as such on the slide.
-
-### Session end
-
-Add a `LOG.md` entry: what was researched, decided and written, and what is next. Update `OPEN-QUESTIONS.md`.
-
-## Narrative Principles
-
-These are what make a flow document feel natural on stage. Apply them in *Shape* and *Review*.
-
-- **Don't open with the messages.** Key messages are discovered by the audience along the way. The thesis is said once, near the end, when the room has already arrived at it.
-- **One story opens and closes the talk.** Prefer the speaker's own experience. Stop it at the tension point and ask the room, then come back to it in the closing ("how would I do it today?").
-- **One rhythm per section:** story or question → one idea → at most one piece of evidence → conversation → bridge sentence to the next section.
-- **Few numbers.** Around three or four headline numbers and two quotes for a one-hour casual talk. Every other fact waits in *If asked*.
-- **Every name gets a line of background.** A study, an organisation or a person cited on stage gets one sentence of who or what they are and why they are credible, so nothing hangs in the air.
+- **Let the room arrive at the message.** A thesis stated up front is heard once and forgotten. A thesis the room has already reached through a story and a conversation sticks. Say it once, near the end. You may still tell the room where the talk is going ("three things today"), so they know where to look, as long as the conclusion stays unsaid.
+- **One story carries the talk,** preferably the speaker's own. Stop it at the point of tension, ask the room, and come back to it at the close ("how would I do it today?"). It is the thread a listener holds onto.
+- **One idea per section,** with at most one piece of evidence, then a conversation, then a bridge to the next section. A second idea in the same section competes with the first, and the room keeps neither.
+- **Few numbers.** For a one-hour casual talk, about three or four headline numbers and two quotes. Each extra number lowers the weight of the others. The rest waits in *If asked*.
+- **Every name gets one line of background:** who or what they are and why they are credible. A name the room does not know is noise.
 - **Data lives on the slides,** not in the speaker's memory. Each section says exactly what its slide shows.
-- **Conversation is designed, not left over.** Each section has its question; one section is marked as the heart of the conversation and is protected from cuts.
-- **Fair framing.** When a striking finding has limits, the section says them ("to be fair: …"). It costs nothing on stage and buys trust.
-- **Plan the cuts.** Leave a buffer, and say which section shrinks first if time runs short.
-
-## Evidence Discipline
-
-Grade every fact in `FACTS.md`:
-
-- **strong** — randomised or controlled study, large independent survey, official primary report, the author's own words.
-- **medium** — vendor telemetry or vendor-run study, a single study, a credible secondary report of a primary source not checked yourself.
-- **weak** — blogs, aggregators, numbers repeated without a traceable origin.
-- **contested** — sources disagree, or the subject disputes it (an incident a company denies). Present as "reported".
-
-On stage: vendor numbers are framed as a consistent signal, not proof; contested incidents are "reported"; correlation is never presented as cause. When you cite a number you didn't verify at the primary source, say so in the research note.
+- **Design the conversation.** A section's question is planned, not left for the end. Mark one conversation as the heart of the talk and protect it from cuts.
+- **Say the limits.** When a striking finding has limits, the section says them ("to be fair: …"). It costs a sentence and buys the room's trust in everything else.
+- **Plan the cuts.** Leave a buffer, and say which section shrinks first when time runs short.
 
 ## Confidentiality
 
-The workspace may hold internal material: names, customer details, internal incidents. Search queries to external services never include internal names or details. Workspace content goes to external services (slide generators, document connectors, publishing) only after the user agrees for that content. Anonymise internal examples on slides and mark them as illustrative.
+A workspace can hold internal material: names, customers, incidents. Search queries never contain internal names or details. Workspace content goes to an external service only after the speaker agrees to that specific content. Internal examples on slides are anonymised and marked illustrative.
 
-## Gotchas
+## Mistakes that cost the receiver
 
-- Dumping research into the chat instead of a note. The chat gets a distillation; the note gets the detail; `FACTS.md` gets the index line.
-- Turning the knowledge base into the talk. A flow that carries every finding is a lecture. If the user says "don't cram it in", believe them and move material to *If asked*.
-- A topic-grouped briefing presented as the talk plan. Users find it scattered: they know the topics already; what they need is the order, the openings and the bridges.
-- Answering a knowledge-base question from memory without saying so. The value of the knowledge base is that every answer is traceable.
-- Writing `FLOW.md` before the skeleton is approved.
-- One question per message during intake and discussion. Stacked questions get partial answers.
-- Using role, audience or example lists narrower than the brief. If the brief says the series is for everyone in the lifecycle, examples and tables cover everyone, not just the people in the first session.
+- **Research dumped into chat.** The speaker then has to dig for the conclusion. Chat gets the answer, the note gets the depth, `FACTS.md` gets the index line.
+- **The knowledge base turned into the talk.** A flow that carries every finding is a lecture. If the speaker says "don't cram it in", believe them and move material to *If asked*.
+- **A briefing grouped by topic, presented as the plan.** The speaker already knows the topics; what they need is the order, the openings and the bridges.
+- **Template blocks filled because the template has them.** A bridge or a question written only to complete a section is noise the speaker has to read past. If a block has nothing to carry, drop it and say why in one line.
+- **An example that looks like a real case.** If you made it up, it says *Illustrative*. The speaker may otherwise retell it as a real case.
+- **Examples and tables narrower than the brief.** If the brief says the series is for everyone in a field, cover everyone, not just the people in the first session.

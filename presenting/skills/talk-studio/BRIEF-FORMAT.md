@@ -1,6 +1,8 @@
 # BRIEF.md Format
 
-`BRIEF.md` grounds every decision about the talk. It is short and rewritten when the picture changes (the change is logged in `DECISIONS.md`).
+**Who reads it:** you, at the start of every session, and any agent that continues the work. Every later choice (what to research, what goes on stage, how strong the evidence must be) is checked against it. The speaker reads it once, when you read it back after intake, to correct your picture.
+
+Keep it short, and rewrite it when the picture changes; log the change in `DECISIONS.md`.
 
 ## Structure
 
@@ -16,28 +18,29 @@
 - What they care about: {concerns, motivations}.
 
 ## Purpose
-- After the talk they should think: {…}
-- After the talk they should do: {…}
-- Success looks like: {observable signal: questions asked, a practice adopted, a follow-up booked}.
+- Afterwards they should think: {…}
+- Afterwards they should do: {…}
+- Success looks like: {an observable signal: questions asked, a practice adopted, a follow-up booked}.
 
 ## Format
 - Duration: {minutes}. Type: talk | conversation | workshop | mixed.
 - Tone: {e.g. friends around a table, formal, persuasive}.
-- Venue and medium: {in person, online, recorded}. Interruptions: {welcome | Q&A at end}.
+- Venue and medium: {in person, online, recorded}. Interruptions: {welcome | Q&A at the end}.
 
 ## The speaker
 - Role and credibility on this topic: {…}
 - Their story: {the personal experience that can carry the talk}.
-- Preferences: {visual style, how much text on slides, language}.
+- Preferences: {visual style, text on slides, language}.
 
 ## Constraints
 - Confidentiality: {what must not leave the workspace or appear on slides}.
 - Must include / must avoid: {…}
-- Deadline: {date of the talk}.
+- Date of the talk: {…}
 ```
 
 ## Rules
 
-- **Purpose is about the audience,** not the speaker. "Show our research" is not a purpose; "leave aware that X and able to start Y" is.
-- **Record the speaker's story** even if it seems small. It is usually the spine.
-- **Keep the audience as wide as the user says it is.** If the talk is part of a series for everyone in a field, write that, so later sections and tables don't narrow to the first session's attendees.
+- **Purpose is about the audience.** "Show our research" describes the speaker. "Leave aware of X and able to start Y" describes the receiver, and that is what every section is checked against.
+- **The audience is as wide as the speaker says.** If the talk is part of a series for everyone in a field, write that. A narrower brief quietly narrows every example and table built on it.
+- **Record the speaker's story** even if it seems small. It usually becomes the spine.
+- **Only what the speaker said.** Anything you inferred (the tone, the stakes) is read back as a question during intake, not written down as given.

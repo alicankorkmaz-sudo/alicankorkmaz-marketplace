@@ -1,5 +1,5 @@
 interface:
   display_name: "Talk Studio"
-  short_description: "Research, decide and distil a talk into a narrative flow document in a stateful workspace"
+  short_description: "Prepare a talk across sessions: sourced research you can question and a flow you can perform"
 policy:
   allow_implicit_invocation: false

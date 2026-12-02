@@ -1,10 +1,9 @@
 # presenting
 
-One skill, `talk-studio`, for preparing a talk the way you would run a small project: across several sessions, with research you can question and a plan you can perform.
+`talk-studio` helps you prepare a talk with research behind it, across as many sessions as it takes. You end up with a plan you can perform and a knowledge base you can question, where every claim says where it comes from and how far it can be trusted.
 
-| Skill | What it does | Invoke |
-|---|---|---|
-| [talk-studio](./skills/talk-studio) | Builds a graded research knowledge base, records the decisions you make along the way, and distils both into a narrative flow document. | `/presenting:talk-studio` |
+**Use it** for a talk, a meeting you lead, a workshop or a speech where the content needs evidence and the preparation spans more than one sitting.
+**Skip it** for a single slide or a quick outline: just ask your agent directly. To learn a topic yourself, use the [`learning`](../learning) plugin.
 
 ## Install
 
@@ -13,44 +12,70 @@ One skill, `talk-studio`, for preparing a talk the way you would run a small pro
 /plugin install presenting@alicankorkmaz-marketplace
 ```
 
-## How it works
+Then run `/presenting:talk-studio` in an empty directory (or a directory where you keep several talks) and say what the talk is and who it is for.
 
-Run it from a *talks home* (each talk gets a subdirectory) or from inside a talk's directory. Say what the talk is and who it is for; the skill interviews you briefly, then follows your lead. You never name a mode.
+## What a session looks like
 
-- **Bring an idea or a source** → it researches, writes one note per question in `research/`, and indexes every number, quote and incident in `FACTS.md` with its source and confidence.
-- **Ask a question** ("what did that study measure?", "which numbers are vendor data?") → it answers from the workspace with citations, and says so when the answer isn't there.
-- **Think aloud and decide** → settled points go into `DECISIONS.md` with your reason, so later sessions don't reopen them.
-- **Ask for the structure** → it shows a skeleton table first; once you approve, it writes `FLOW.md`.
-- **Bring notes on the flow** → it fills the gaps from the knowledge base, researching only what is missing.
+You never pick a mode; you just talk.
 
-Come back days later and say "let's continue": it reads the brief, decisions, open questions and the log, and picks up where you left off.
+| You say | It does |
+|---|---|
+| "Prepare a 45-minute talk on AI code review for our dev team" | Asks a few questions, one at a time (audience, purpose, format, your own story with the topic), then reads the brief back to you in five lines. |
+| "Look into whether AI makes developers faster" | Researches primary sources first, writes a note, and replies with the short answer, its confidence and the note's path. |
+| "Which of our numbers are vendor data?" | Answers from the workspace with citations, and says so when the answer isn't there instead of guessing. |
+| "No hands-on, let's make it a conversation" | Records the decision with your reason and tells you in one line what it recorded. |
+| "Give me the structure" | Shows a short skeleton first; writes the flow document only after you approve it. |
+| "Let's continue" (days later) | Reads the brief, decisions, open questions and log, and tells you in two sentences where things stand. |
 
-## The flow document
+## What you get
 
-`FLOW.md` is a plan of the talk in performance order, not a script and not a topic summary. Each section has:
+**A flow document (`FLOW.md`)**: the talk in performance order, in your voice. A section looks like this:
 
-- the minutes it takes and what it is doing in the arc,
-- how it opens (a story, a show of hands, a callback),
-- what is said, with a line of background for every study, organisation or person cited,
-- exactly what its slide shows,
-- the question for the room,
-- the bridge sentence into the next section.
+```md
+## 2. The speed we feel (8–16 min)
 
-It closes with an *If asked* table (research that didn't make it into the talk), the slide list and a time plan saying what to cut first.
+**What we are doing:** Let the room notice that feeling faster and being faster can differ.
 
-## Stakes levels
+**Opening:** Show of hands: "Who finished something this week faster thanks to AI?"
 
-`casual` (team chat, meetup), `standard` (internal presentation, client demo) and `high-stakes` (conference, board, pitch) set how deep the research goes, how strong the evidence on stage must be, and whether rehearsal notes and an objection map are added.
+**What is said:**
+- Most of us would say yes, and so did the developers in this study.
+- **METR:** an independent lab that evaluates AI capabilities. In a randomised trial, experienced
+  open-source developers were 19% slower with AI tools while believing they were 20% faster. [F001]
+- **To be fair:** 16 developers on their own large codebases; a narrow setting, not a general verdict.
 
-## Files
+**Slide 3, felt vs measured:** Two bars, "felt +20%" and "measured −19%". Source: METR, 2025.
+
+**Conversation:** "Where would you expect your own gap to be biggest?" → note answers for section 4.
+
+**Bridge:** "If the feeling can mislead us, what can we measure instead?"
+```
+
+Every number comes from the knowledge base with its ID, every name gets a line of background, and anything the agent made up (an example scenario, a sample artefact) is marked *Illustrative*, so you never retell an invented case as a real one. The document ends with an *If asked* table for research that didn't make the cut, the slide list and a plan for what to cut first if time runs short.
+
+**A knowledge base** in plain Markdown files:
 
 ```
 BRIEF.md            audience, purpose, format, stakes, constraints, your story
 SOURCES.md          sources you brought and sources found, annotated and graded
 research/NNNN-*.md  one note per research question
-FACTS.md            index of every usable number, quote, incident, definition
+FACTS.md            every usable number, quote, incident, definition, with source and confidence
 DECISIONS.md        what was settled, and why
 OPEN-QUESTIONS.md   what to verify, research, or ask you
 FLOW.md             the flow document
 LOG.md              one entry per session
 ```
+
+Evidence is graded **strong**, **medium**, **weak** or **contested**, and the grade decides how a claim may be said on stage: vendor numbers as a signal, disputed incidents as "reported".
+
+## Stakes
+
+Tell it how much is riding on the talk, or it will ask:
+
+- **casual** (team chat, meetup): a few good sources, limits said aloud.
+- **standard** (internal presentation, client demo): every claim on stage sourced; a Q&A table and a timing plan.
+- **high-stakes** (conference, board, pitch): competing views and counter-evidence, headline claims checked at the primary source, rehearsal notes and an objection map.
+
+## Internal material
+
+A workspace can hold internal names and incidents. The skill keeps them out of search queries, asks before sending any content to an external service (slide generators, document connectors), and anonymises internal examples on slides.

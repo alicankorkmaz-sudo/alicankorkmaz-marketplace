@@ -24,7 +24,7 @@
     {
       "name": "presenting",
       "source": "./presenting",
-      "description": "talk-studio: prepare a talk across sessions. Graded research knowledge base you can question, decisions log, and a narrative flow document with per-section slides, conversation questions and bridges.",
+      "description": "talk-studio: prepare a talk with research behind it, across sessions. Graded knowledge base you can question, decisions log, and a flow document where every claim is traceable.",
       "category": "productivity",
       "keywords": [
         "presentation",

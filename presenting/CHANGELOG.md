@@ -5,6 +5,20 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-02
+
+### Changed
+- Rewrote `talk-studio` and its format files around the receiver of each output (the speaker in chat, the speaker reading `FLOW.md`, the audience, whoever gets forwarded slides, the next session). Rules now carry their reason, so an agent can apply them to cases they don't name.
+- Every claim now has one of three origins kept apart everywhere: found (graded), the speaker's own, or the agent's proposal.
+- Inferred decisions are announced in chat and recorded with `Settled by`; they count once the speaker has seen them.
+- Invented examples, scenarios and sample artefacts in `FLOW.md` are marked *Illustrative*.
+- `FLOW.md` section blocks are the usual shape, not a quota: a block with nothing to carry is dropped, with one line saying why.
+- A short signpost of where the talk goes is allowed at the start; the thesis is still said once, near the end.
+- Slides must stand alone when forwarded: a source line on every data slide.
+- `FACTS.md` rows for the speaker's own claims (`user`), and facts recalled from memory are graded `weak` with a verify entry.
+- `SOURCES.md` gains an *Internal* section; README rewritten for someone deciding whether to install: when to use and skip it, a session walkthrough, and a sample flow section.
+
+
 ## [0.1.0] - 2026-11-18
 
 ### Added
