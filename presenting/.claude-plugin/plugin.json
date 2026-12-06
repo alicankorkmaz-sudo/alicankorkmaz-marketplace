@@ -1,7 +1,7 @@
 {
   "name": "presenting",
-  "version": "0.2.0",
-  "description": "talk-studio: prepare a talk with research behind it, across sessions. A graded knowledge base you can question, a decisions log, and a flow document in performance order where every claim is traceable and every invented example is marked.",
+  "version": "0.3.0",
+  "description": "Two skills for a talk. talk-studio: prepare it with research behind it, across sessions (a graded knowledge base you can question, a decisions log, a flow document where every claim is traceable). stage-craft: take it to the stage (title and abstract, a one-statement-per-slide storyboard, a stage plan with checkpoints and last exits, rehearsals, feedback for the next edition) and grow as a speaker one exercise at a time, after Lemi Orhan Ergin's presentation technique.",
   "author": {
     "name": "Alican Korkmaz",
     "url": "https://github.com/alicankorkmaz-sudo"
@@ -9,6 +9,6 @@
   "homepage": "https://github.com/alicankorkmaz-sudo/alicankorkmaz-marketplace/tree/main/presenting",
   "repository": "https://github.com/alicankorkmaz-sudo/alicankorkmaz-marketplace",
   "license": "MIT",
-  "keywords": ["presentation", "talk", "public-speaking", "research", "knowledge-base", "storytelling", "meeting", "workshop", "productivity"],
-  "skills": ["./skills/talk-studio"]
+  "keywords": ["presentation", "talk", "public-speaking", "research", "knowledge-base", "storytelling", "slides", "deck", "rehearsal", "stage-fright", "cfp", "meeting", "workshop", "productivity"],
+  "skills": ["./skills/talk-studio", "./skills/stage-craft"]
 }

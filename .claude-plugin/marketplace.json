@@ -4,7 +4,7 @@
     "name": "Alican Korkmaz",
     "url": "https://github.com/alicankorkmaz-sudo"
   },
-  "description": "Skills for coding agents: learning (fast-learning and road-to-mastery) and presenting (talk-studio, a stateful workspace for researching and planning a talk).",
+  "description": "Skills for coding agents: learning (fast-learning and road-to-mastery) and presenting (talk-studio, a stateful workspace for researching and planning a talk, and stage-craft, which takes the talk to the stage and keeps the speaker practising).",
   "plugins": [
     {
       "name": "learning",
@@ -24,7 +24,7 @@
     {
       "name": "presenting",
       "source": "./presenting",
-      "description": "talk-studio: prepare a talk with research behind it, across sessions. Graded knowledge base you can question, decisions log, and a flow document where every claim is traceable.",
+      "description": "talk-studio: prepare a talk with research behind it, across sessions (graded knowledge base, decisions log, traceable flow document). stage-craft: title and abstract, a one-statement-per-slide storyboard, a stage plan with checkpoints and last exits, rehearsals, feedback for the next edition, and one exercise at a time for the speaker, after Lemi Orhan Ergin's presentation technique.",
       "category": "productivity",
       "keywords": [
         "presentation",
@@ -32,7 +32,10 @@
         "public-speaking",
         "research",
         "knowledge-base",
-        "storytelling"
+        "storytelling",
+        "slides",
+        "rehearsal",
+        "stage-fright"
       ]
     }
   ]

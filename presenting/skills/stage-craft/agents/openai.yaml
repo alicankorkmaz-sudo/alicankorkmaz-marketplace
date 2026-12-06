@@ -1,0 +1,5 @@
+interface:
+  display_name: "Stage Craft"
+  short_description: "Take a talk to the stage: title and abstract, a one-statement-per-slide storyboard, a stage plan for the clock and for what goes wrong, and one exercise at a time for the speaker"
+policy:
+  allow_implicit_invocation: false

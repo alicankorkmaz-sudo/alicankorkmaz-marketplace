@@ -1,6 +1,6 @@
 ---
 name: talk-studio
-description: 'Use when the user is preparing a talk, presentation, meeting, workshop session or speech and wants research behind it, often across several sessions: "prepare a talk on X", "help me plan a presentation", "research this for my session", "sunum hazırlayalım", "toplantı planı çıkaralım", "bu konuyu sunumum için araştır", "konuşma hazırlığı", or /presenting:talk-studio. Also use to continue a talk workspace (a directory with BRIEF.md, FACTS.md, FLOW.md or research/): the user greets, says "devam edelim", brings an idea or a source, asks about the research ("Faros verisi neydi?", "what was our strongest evidence for X?"), or gives notes on the flow. Produces a graded knowledge base the user can question and a flow document they can perform. Not for a single slide or a quick outline without research (answer directly), and not for learning a topic yourself (use the learning skills).'
+description: 'Use when the user is preparing a talk, presentation, meeting, workshop session or speech and wants research behind it, often across several sessions: "prepare a talk on X", "help me plan a presentation", "research this for my session", "sunum hazırlayalım", "toplantı planı çıkaralım", "bu konuyu sunumum için araştır", "konuşma hazırlığı", or /presenting:talk-studio. Also use to continue a talk workspace (a directory with BRIEF.md, FACTS.md, FLOW.md or research/): the user greets, says "devam edelim", brings an idea or a source, asks about the research ("Faros verisi neydi?", "what was our strongest evidence for X?"), or gives notes on the flow. Produces a graded knowledge base the user can question and a flow document they can perform. Not for a single slide or a quick outline without research (answer directly), not for turning a finished plan into a title, slides or a stage plan (use stage-craft), and not for learning a topic yourself (use the learning skills).'
 argument-hint: What is the talk about, and for whom?
 effort: medium
 ---
@@ -80,14 +80,17 @@ Create each file when you first write to it. Supersede facts and decisions inste
 
 The user never names a mode. Infer what they need from what they say.
 
-**Start.** Read `BRIEF.md`, `DECISIONS.md`, `OPEN-QUESTIONS.md`, the last three `LOG.md` entries and the `FACTS.md` index, and `FLOW.md` if it exists. Read research notes only when needed. If the user opened with something concrete, go straight to it. Otherwise tell them in two sentences where the talk stands and what the most useful next step is.
+**Start.** Read `BRIEF.md`, `DECISIONS.md`, `OPEN-QUESTIONS.md`, the last three `LOG.md` entries and the `FACTS.md` index, and `FLOW.md` if it exists. If the talks home has a `SPEAKER.md` (kept by `stage-craft`), read its stories and lessons too. Read research notes only when needed. If the user opened with something concrete, go straight to it. Otherwise tell them in two sentences where the talk stands and what the most useful next step is.
 
-**Intake** (no brief yet, or a thin one). Ask one question per message, because stacked questions get partial answers: who the audience is and what they already know, what they should think or do afterwards, duration and format, tone, stakes, venue, confidentiality limits. Then ask for the sources they trust and for **their own story** with the topic: it usually becomes the spine, and it is what makes the talk theirs. Write `BRIEF.md` and read it back in five lines, so they can correct your picture before anything is built on it.
+**Intake** (no brief yet, or a thin one). Ask one question per message, because stacked questions get partial answers: who the audience is and what they already know, what they should think or do afterwards, duration and format, tone, stakes, venue, confidentiality limits. Then ask for the sources they trust and for **their own story** with the topic: it usually becomes the spine, and it is what makes the talk theirs. Ask what they have lived on this topic and where that experience ends: the talk claims nothing past that line, and the speaker does not have to be an expert to give it. If nobody knows the audience's level, do not assume beginners. If the talk is for one team or one company, ask whether the speaker can hear that group's problems with the topic before the day. Once the date is known, lay the time until then out as research, flow, slides and rehearsal. Write `BRIEF.md` and read it back in five lines, so they can correct your picture before anything is built on it.
 
 **Research** (a topic, a hunch, a source, "look into this").
 
 - Read the speaker's own sources first, and note what they actually say before looking elsewhere.
 - Then primary sources (studies, official reports, the author's own post), then strong secondary coverage. Prefer recent work where the field moves fast.
+- For an idea the talk rests on, read the people who first stated it before today's commentary, and note where the two differ. Define the two or three base concepts from a primary source even when the speaker knows them well.
+- Look for the side that says the speaker is wrong, at every stakes level: where the thing fails, who complains, the strongest objection. Record what you find as facts of their own; they become the *To be fair* lines and the *If asked* rows. High stakes adds depth to this, it does not introduce it.
+- A story, a case or a quote that an AI supplied, you included, is a lead. It becomes a finding only when its source has been read.
 - Write one note per question in `research/`; add every usable item to `FACTS.md` and every source to `SOURCES.md`.
 - In chat, give the short answer with its confidence and the note's path. The detail belongs in the note: the speaker needs the conclusion now and the depth later.
 - Mark each note's relevance (spine, support, if-asked, out). Most findings serve the speaker's confidence and the Q&A, not the slides.
@@ -102,13 +105,14 @@ The user never names a mode. Infer what they need from what they say.
 
 **Shape** (enough material, or the speaker asks for the structure).
 
-1. Show the skeleton first, in chat: per section the minutes, how it opens, the one idea, the conversation question, and the bridge. Approving a short skeleton is cheap; finding a wrong order inside a finished document is expensive.
-2. After approval, write `FLOW.md` per [FLOW-FORMAT.md](./FLOW-FORMAT.md), drawing facts only from `FACTS.md`.
-3. Facts that did not make it go to the *If asked* table, not into the sections.
+1. Agree the one message: the talk in a single sentence, and what a listener who hears it would want to look up on the way out. Record it in `BRIEF.md`. It is the thesis the flow arrives at, and the test for what stays.
+2. Show the skeleton, in chat: per section the minutes, how it opens, the one idea, the conversation question, and the bridge. Approving a short skeleton is cheap; finding a wrong order inside a finished document is expensive. A first skeleton may hold more than the slot allows; say by how much, and cut it with the speaker in passes.
+3. After approval, write `FLOW.md` per [FLOW-FORMAT.md](./FLOW-FORMAT.md), drawing facts only from `FACTS.md`.
+4. Facts that did not make it go to the *If asked* table, not into the sections. Expect most of the research to end there: a talk that uses about a third of what was found is normal.
 
 **Review** (notes on `FLOW.md`). Fill gaps from the knowledge base first and research only what is missing. Edit `FLOW.md` in place and add a line to *Revisions*. If an approved section moves or shrinks, say so: the speaker approved that version and is entitled to know what changed.
 
-**Slides** (optional). Build them from the *Slide* blocks in `FLOW.md`. Ask before sending any workspace content to an external service (slide generators, document connectors); the brief's confidentiality limits apply. Each slide has to stand alone, because it will be forwarded without the speaker: a source line on every data slide, and *Illustrative* on anything anonymised or invented.
+**Slides, title, delivery** (optional). These belong to the `stage-craft` skill, which works in this same workspace: it turns `FLOW.md` into a slide-by-slide storyboard (`DECK.md`), a title and abstract (`PITCH.md`) and a stage plan (`STAGE.md`). Hand over once the flow is approved. If `stage-craft` is not installed, build slides from the *Slide* blocks in `FLOW.md`. Either way, ask before sending any workspace content to an external service (slide generators, document connectors); the brief's confidentiality limits apply. Each slide has to stand alone, because it will be forwarded without the speaker: a source line on every data slide, and *Illustrative* on anything anonymised or invented.
 
 **End.** Add a `LOG.md` entry and update `OPEN-QUESTIONS.md`. If the talk lives in a project with its own status file, add the entry there too.
 
@@ -116,6 +120,8 @@ The user never names a mode. Infer what they need from what they say.
 
 A live audience cannot scroll back. They receive the talk once, in order, at the speaker's pace. The principles below follow from that.
 
+- **One message.** A room leaves a forty-minute talk with one or two things. Every section is checked against the message agreed in `BRIEF.md`; what does not carry it waits in *If asked*. A talk that informs without a message is a training session.
+- **The slot sets the shape.** Fifteen minutes, forty-five minutes and an hour are different talks. In fifteen or twenty the flow goes straight to the message.
 - **Let the room arrive at the message.** A thesis stated up front is heard once and forgotten. A thesis the room has already reached through a story and a conversation sticks. Say it once, near the end. You may still tell the room where the talk is going ("three things today"), so they know where to look, as long as the conclusion stays unsaid.
 - **One story carries the talk,** preferably the speaker's own. Stop it at the point of tension, ask the room, and come back to it at the close ("how would I do it today?"). It is the thread a listener holds onto.
 - **One idea per section,** with at most one piece of evidence, then a conversation, then a bridge to the next section. A second idea in the same section competes with the first, and the room keeps neither.
@@ -124,7 +130,13 @@ A live audience cannot scroll back. They receive the talk once, in order, at the
 - **Data lives on the slides,** not in the speaker's memory. Each section says exactly what its slide shows.
 - **Design the conversation.** A section's question is planned, not left for the end. Mark one conversation as the heart of the talk and protect it from cuts.
 - **Say the limits.** When a striking finding has limits, the section says them ("to be fair: …"). It costs a sentence and buys the room's trust in everything else.
-- **Plan the cuts.** Leave a buffer, and say which section shrinks first when time runs short.
+- **The opening goes straight in.** A one-sentence hello, then the story or the question. No apology and no hedge ("I will try my best", "I had little time"): they lower what the room expects before anything has been said.
+- **References the room knows.** A joke, a film line or a cultural reference is checked against who is in the room. One that only the speaker's generation recognises lands on a few people; one that touches politics, religion, nations or sport can turn the room. If unsure, leave it out.
+- **Plan the cuts.** Leave a buffer, say which section shrinks first when time runs short, and decide what the talk becomes if the organiser halves the slot on the day.
+
+## Where these practices come from
+
+The one message, the lived topic, the opposing side, the first authors, the cut to a third, the checked reference and the plain opening follow Lemi Orhan Ergin's course on how he prepares and gives talks (modules 2 to 4). `stage-craft` keeps the notes on it, lesson by lesson, in [`LEMIS-WAY-TALK.md`](../stage-craft/LEMIS-WAY-TALK.md). They are his method and he presents them as such, so when the speaker works differently, the speaker's way wins.
 
 ## Confidentiality
 
