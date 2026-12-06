@@ -1,6 +1,6 @@
 {
   "name": "presenting",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Two skills for a talk. talk-studio: prepare it with research behind it, across sessions (a graded knowledge base you can question, a decisions log, a flow document where every claim is traceable). stage-craft: take it to the stage (title and abstract, a one-statement-per-slide storyboard, a stage plan with checkpoints and last exits, rehearsals, feedback for the next edition) and grow as a speaker one exercise at a time, after Lemi Orhan Ergin's presentation technique.",
   "author": {
     "name": "Alican Korkmaz",

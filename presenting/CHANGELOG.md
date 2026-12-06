@@ -5,6 +5,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-06
+
+### Fixed
+- `stage-craft`: shortened the skill description to fit the 1024-character limit of the Agent Skills format; hosts that enforce the limit would not load the skill.
+
 ## [0.3.0] - 2026-12-06
 
 ### Added
