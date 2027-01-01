@@ -16,6 +16,7 @@ Before 0.2.0 the two skills shipped as separate plugins, `fast-learning` (0.1.0)
 
 ### Changed
 - `road-to-mastery`: a diagnostic question carries no tips, analogies or framing on how to approach it.
+- `road-to-mastery`: where there is physical risk, the mentor teaches safety, checks it with one question and waits for the answer before giving any hands-on step, a safety measurement included.
 
 ### Migration
 - Existing workspaces keep working. A `SKILL-MAP.md` without governing principles is used as it is; `road-to-mastery` adds them after the recall questions of the next session and shows them to the user. Levels, rungs and evidence don't change.
