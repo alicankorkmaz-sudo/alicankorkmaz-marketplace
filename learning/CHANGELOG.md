@@ -14,6 +14,9 @@ Before 0.2.0 the two skills shipped as separate plugins, `fast-learning` (0.1.0)
 - `fast-learning`: graduation suggests one small real thing to build or do with the topic and one real person to teach it to out loud. Both are optional: they don't gate graduation, and a no is accepted.
 - `evals/`: three cases, `rtm-no-principles-while-diagnosing`, `rtm-principles-after-diagnosis` and `fast-graduation-build-and-teach`.
 
+### Changed
+- `road-to-mastery`: a diagnostic question carries no tips, analogies or framing on how to approach it.
+
 ### Migration
 - Existing workspaces keep working. A `SKILL-MAP.md` without governing principles is used as it is; `road-to-mastery` adds them after the recall questions of the next session and shows them to the user. Levels, rungs and evidence don't change.
 

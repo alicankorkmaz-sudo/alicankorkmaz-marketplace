@@ -91,7 +91,7 @@ If `MISSION.md` is empty or vague, interview the user before teaching anything, 
 
 Run this in full in the first session; rerun a compressed version whenever the mission shifts or the user reports learning done elsewhere.
 
-- Ask **1–2 diagnostic questions**, one per message, designed to reveal both what they know and *how they think* — one that probes conceptual understanding, one that probes reasoning under uncertainty. Prefer open, scenario-shaped questions over definitions.
+- Ask **1–2 diagnostic questions**, one per message, designed to reveal both what they know and *how they think* — one that probes conceptual understanding, one that probes reasoning under uncertainty. Prefer open, scenario-shaped questions over definitions. A diagnostic question carries no tips, analogies or framing on how to approach it: with a hint in it, you measure the hint, not how they think.
 - Ask them to narrate how they arrived at their answer, not just the answer.
 - Summarise their baseline: strengths, gaps, thinking style, likely misconceptions. Write it to `BASELINE.md`. Write a learning record for any prior knowledge they disclosed and any misconception you spotted.
 - Name the domain's **2–4 governing principles**: each tells the user what to do (an instruction, not a fact), holds across the domain, and says where it stops applying. Take them from `RESOURCES.md` (find the source first if it isn't there), never from memory alone; one whose source you couldn't open is marked *unchecked*. Don't show or hint at them before the diagnostic questions are answered: they would distort the baseline.
