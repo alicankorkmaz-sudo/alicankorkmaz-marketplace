@@ -137,7 +137,14 @@ Then write `lessons/NNNN-slug.md` (shortcuts used, explain-back verbatim) and up
 
 ## Graduation
 
-When every core lesson is done and its concept has survived SRS box 3, the outcome is met. Say so, walk the done-when checks in `MISSION.md` with the user, then offer two paths:
+When every core lesson is done and its concept has survived SRS box 3, the outcome is met. Say so, walk the done-when checks in `MISSION.md` with the user, then suggest two things to do with the topic, one line each:
+
+- **Build or do:** one small real thing the core lessons are enough for, useful in the user's own life or work, and not a repeat of a done-when check.
+- **Teach:** one real person to explain it to out loud. Pick someone the user has mentioned; otherwise say what kind of person fits and let the user choose. Never invent a name.
+
+Both are optional and neither gates graduation: the outcome is already met. State them as suggestions, not questions, with no date or plan attached. If the user declines, accept it and don't bring them up again (note it in `NOTES.md`).
+
+In the same message, offer two paths:
 
 - **Hold:** weekly SRS drills until every concept retires at box 6.
 - **Deepen:** open a `road-to-mastery` workspace on the same topic, in a different directory (in a learning home, road-to-mastery picks a sibling directory itself), and carry `RESOURCES.md` and the *Pruned* list over: the pruned concepts are the depth backlog.

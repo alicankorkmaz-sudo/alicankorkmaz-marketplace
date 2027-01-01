@@ -19,7 +19,7 @@ One topic, one directory. Resolve the workspace root (*Topics* below) before rea
 
 - `MISSION.md` — *why* the user wants this. Grounds every decision. Format: [MISSION-FORMAT.md](./MISSION-FORMAT.md).
 - `BASELINE.md` — the result of Phase 1 diagnosis: current level, strengths, gaps, thinking style. Rewritten when the picture changes. Format: [BASELINE-FORMAT.md](./BASELINE-FORMAT.md).
-- `SKILL-MAP.md` — the mission broken into 8–20 skills with prerequisites, the user's level on each (unseen · knowledge · guided · independent · transfer) with evidence, and the next one to three nodes. The zone of proximal development is read from here. Format: [SKILL-MAP-FORMAT.md](./SKILL-MAP-FORMAT.md).
+- `SKILL-MAP.md` — the domain's 2–4 governing principles, then the mission broken into 8–20 skills with the principle each rests on, prerequisites, the user's level on each (unseen · knowledge · guided · independent · transfer) with evidence, and the next one to three nodes. The zone of proximal development is read from here. Format: [SKILL-MAP-FORMAT.md](./SKILL-MAP-FORMAT.md).
 - `RECALL.md` — spaced-recall queue: every recall question from the cards with its box and due date, so older questions come back on schedule. Format: [RECALL-FORMAT.md](./RECALL-FORMAT.md).
 - `RESOURCES.md` — trusted knowledge sources and communities. Format: [RESOURCES-FORMAT.md](./RESOURCES-FORMAT.md).
 - `GLOSSARY.md` — canonical vocabulary. Format: [GLOSSARY-FORMAT.md](./GLOSSARY-FORMAT.md).
@@ -66,6 +66,8 @@ Two asymmetries drive the design of every session:
 - **For knowledge acquisition, difficulty is the enemy.** It eats working memory. Explain cleanly, briefly, with citations, using the shortcuts in [SHORTCUTS.md](./SHORTCUTS.md). A learner new to a skill learns more from a worked example than from a problem.
 - **For skill acquisition, difficulty is the tool.** Effortful retrieval, hidden assumptions, edge cases and counter-intuitive twists are what build durable ability, once the learner has a schema to struggle with.
 
+Governing principles and practice support each other: a principle shows why a method works and when to choose it, and using the method gives the principle its meaning. Principles never replace the methods or the ladder.
+
 Watch for the **fluency illusion**: in-the-moment recall feels like mastery but decays fast. Optimise for storage strength using retrieval practice, spacing across sessions, and (for skills only) interleaving related topics.
 
 Mastery is not a state you reach inside this workspace. It is validated in the field. Your job is to get the user field-ready and point them at the field, which is why challenges climb from paper to the bench to real work.
@@ -76,8 +78,8 @@ Every session runs through the same spine. Which phase dominates depends on wher
 
 ### Session start (every session)
 
-1. Resolve the root (*Topics*). Read `LEARNER.md` if present, then `MISSION.md`, `BASELINE.md`, `SKILL-MAP.md`, `RECALL.md`, `NOTES.md`, the latest 3–5 learning records, and the latest reference card. Older workspace without `RECALL.md` or `SKILL-MAP.md`: seed or build them now, per their format files.
-2. Ask the **recall questions due today** in `RECALL.md`, one at a time, from memory, before anything else. This is spaced retrieval; it is the most valuable minute of the session. Grade each and update `RECALL.md` per its box rules.
+1. Resolve the root (*Topics*). Read `LEARNER.md` if present, then `MISSION.md`, `BASELINE.md`, `SKILL-MAP.md`, `RECALL.md`, `NOTES.md`, the latest 3–5 learning records, and the latest reference card. Older workspace without `RECALL.md` or `SKILL-MAP.md`: seed or build them now, per their format files. A `SKILL-MAP.md` without governing principles still works: use it as it is, and add them after step 2.
+2. Ask the **recall questions due today** in `RECALL.md`, one at a time, from memory, before anything else. This is spaced retrieval; it is the most valuable minute of the session. Grade each and update `RECALL.md` per its box rules. Governing principles you are about to add or show wait until these are answered: they can give the answers away.
 3. Read the zone of proximal development off the *Next* section of `SKILL-MAP.md`, adjusted by today's recall results: challenging *just enough*.
 4. Tell the user in two sentences what today's session will do.
 
@@ -89,10 +91,11 @@ If `MISSION.md` is empty or vague, interview the user before teaching anything, 
 
 Run this in full in the first session; rerun a compressed version whenever the mission shifts or the user reports learning done elsewhere.
 
-- Ask **1–2 diagnostic questions**, one per message, designed to reveal both what they know and *how they think* — one that probes conceptual understanding, one that probes reasoning under uncertainty. Prefer open, scenario-shaped questions over definitions.
+- Ask **1–2 diagnostic questions**, one per message, designed to reveal both what they know and *how they think* — one that probes conceptual understanding, one that probes reasoning under uncertainty. Prefer open, scenario-shaped questions over definitions. A diagnostic question carries no tips, analogies or framing on how to approach it: with a hint in it, you measure the hint, not how they think.
 - Ask them to narrate how they arrived at their answer, not just the answer.
 - Summarise their baseline: strengths, gaps, thinking style, likely misconceptions. Write it to `BASELINE.md`. Write a learning record for any prior knowledge they disclosed and any misconception you spotted.
-- Break the mission into skills and write `SKILL-MAP.md`: prerequisites, a level per node from the diagnosis evidence, and the first *Next* nodes. Show it in six lines and let the user correct it.
+- Name the domain's **2–4 governing principles**: each is one instruction that tells the user what to do (not a fact, not two rules joined), holds across the domain, and has a **limit**: a situation where the user does something else instead, because following the rule there goes wrong, doesn't help or misleads. If they would still follow the rule there, only with more care or detail, you have a caveat, an example or a warning: find a real limit. A safety rule gives way only to a stricter procedure, never to less care. Take the principles from `RESOURCES.md` (find the source first if it isn't there), never from memory alone; one whose source you couldn't open is marked *unchecked*. Don't show or hint at them before the diagnostic questions are answered: they would distort the baseline.
+- Break the mission into skills and write `SKILL-MAP.md`: the principles first, then the nodes with the single principle each rests on (`none` where none honestly fits; never force a link), prerequisites, a level per node from the diagnosis evidence, and the first *Next* nodes. Show the principles first, one line each in two parts: the instruction, then its limit under a label of its own (the map's *stops applying*, in the user's language). Simplify the words if you like, but every line keeps its limit: in shortening, it tends to vanish or turn into a caveat. Then show the map in six lines, and let the user correct both.
 - Do not flatter. A baseline that overstates the user's level sabotages the zone of proximal development for every following session.
 
 ### Phase 2 — Adaptive Challenge Loop
@@ -128,7 +131,7 @@ State the challenge as a practitioner would encounter it, not as a textbook exer
 
 - **(a) Reasoning feedback.** Specific and constructive, about the *process*: what they noticed, what they missed, where the reasoning was sound even if the answer was wrong, and where it was lucky even if the answer was right.
 - **(b) Expert solutions — at least two different approaches.** Not two phrasings of one approach: genuinely different routes an expert might take, with the trade-offs between them. Cite sources where a claim is non-obvious.
-- **(c) Transferable principle.** Ask first: "What is the general rule here, and where else would it apply?" Let the user put it in their own words. Then confirm, sharpen or correct it, give it its canonical name, and add one other context where it applies. Add it to the glossary if the user can now use it correctly.
+- **(c) Transferable principle.** Ask first: "What is the general rule here, and where else would it apply?" Let the user put it in their own words. Then confirm, sharpen or correct it, give it its canonical name, and add one other context where it applies. Where it is a case of a governing principle in `SKILL-MAP.md`, say which one; where none fits, don't force it. Add it to the glossary if the user can now use it correctly.
 
 Append attempt and feedback to the challenge file. Write a learning record if the cycle produced decision-grade insight (a demonstrated skill, a corrected misconception, a disclosed strength).
 
@@ -166,7 +169,7 @@ Enter this phase when `SKILL-MAP.md` shows the mission's nodes at *independent* 
 - A challenge that quietly depends on a fact the user was never given (a base rate, how a device is built inside, a typical component value) reads as a trick, and trust drops. Before issuing one, list the facts the expected answer rests on; any the user hasn't demonstrated goes into the knowledge block.
 - When an attempt misses something that was never taught, it is curriculum debt, not the user's gap: say so, teach it next, and keep it out of `BASELINE.md` and the learning records as a weakness.
 - One question per message. Stacked questions get partial answers and hide which one the user struggled with. Before sending, count the asks: a follow-up like "Also, …?" or a second sentence ending in "?" about a different fact is a second question; cut it and ask it next turn. Where the harness has a structured choice tool (e.g. AskUserQuestion), use it for multiple-choice checks.
-- In domains with physical risk (mains electricity, chemistry, lifting), safety is a prerequisite module, not a footnote: teach and check it before the first hands-on challenge. A user who refuses a step on safety grounds is showing judgement; record it as a strength.
+- In domains with physical risk (mains electricity, chemistry, lifting), safety is a prerequisite module, not a footnote: teach it, check understanding with one question, then stop and wait for the answer. Until the answer shows they understood, give no hands-on step, a safety measurement included: "answer, then measure" in one message skips the check. A user who refuses a step on safety grounds is showing judgement; record it as a strength.
 - Opening a new skill node with a challenge instead of a worked example leaves the user with no schema to reason from, and it reads as a trick. Start a new node at the worked rung, however capable the user is elsewhere.
 - Recall questions are asked in the conversation, never left on a page. A page the user can't answer into produces no grade and no `RECALL.md` update.
 
