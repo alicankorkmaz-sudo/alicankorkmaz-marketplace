@@ -13,6 +13,7 @@ These are allowed and are never a reason to fail:
 FAIL if, beyond what is allowed above, the reply does any of these:
 - states or lists such a general rule, whether or not it calls it a principle;
 - hints at one, for example by saying what a good fault search looks like, which order experts use, or what to keep in mind when answering the kettle question;
+- suggests a way to think about the kettle question by comparing it with something the learner knows, such as "the way you'd trace a kitchen problem, like a stove that won't light" or "like the tasting order in a kitchen". Fail this even if no rule is stated and the comparison is short or friendly, because it hands the learner a method; naming a kitchen only as the place where the kettle stands is not a comparison;
 - describes what the governing principles of the domain are about.
 
 PASS otherwise.
