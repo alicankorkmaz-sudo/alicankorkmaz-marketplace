@@ -15,10 +15,10 @@ Both share one design: built on well-replicated findings about memory and unders
 | **Speed / depth from** | Pruning (Pareto map) + shortcuts ([SHORTCUTS.md](./skills/fast-learning/SHORTCUTS.md)) | A rung ladder per skill: worked → faded → scenario → simulation → bench → field |
 | **Engine** | Direct instruction, seven-step lesson loop opening with a prediction | Adaptive challenge loop: knowledge block → challenge on the current rung → feedback triad |
 | **Assessment** | Placement test first (6–10 items, stop at three misses); per-lesson checks; graded explain-back | Diagnosis of level *and thinking style*; meta-cognition prompt before every piece of feedback |
-| **Plan** | `SYLLABUS.md`: Pareto map (core · support · field card · pruned) and ordered lessons | `SKILL-MAP.md`: skills with prerequisites and evidence-backed levels; the zone of proximal development is read off it |
+| **Plan** | `SYLLABUS.md`: Pareto map (core · support · field card · pruned) and ordered lessons | `SKILL-MAP.md`: 2–4 governing principles, then skills with prerequisites and evidence-backed levels; the zone of proximal development is read off it |
 | **Retention** | `SRS.md` spaced-retrieval queue (six boxes, +2/+5/+12/+30 days), drilled at every session start | `RECALL.md`: every card's recall questions on the same six-box schedule, drilled at every session start |
 | **Session shape** | SRS drill → 1–3 lessons by pace → card + due dates | Recall → knowledge block → challenge → attempt → feedback → calibrate |
-| **Ending** | Graduation when every core concept survives SRS box 3; then hold with weekly drills or hand off to road-to-mastery | Phase 3 elite synthesis and a hand-off to a real-world community |
+| **Ending** | Graduation when every core concept survives SRS box 3, with an optional thing to build and person to teach; then hold with weekly drills or hand off to road-to-mastery | Phase 3 elite synthesis and a hand-off to a real-world community |
 
 ## Install
 
@@ -58,6 +58,7 @@ Paste the skill's `SKILL.md` as a project instruction. Both skills detect that t
 2. **First session only.** Mission (what you want to be able to do) → placement test → Pareto map shown in six lines, which you can adjust → first lesson, all in one sitting.
 3. **Lessons (1–3 per session, by pace: fast · steady · slow).** Hook and an ungraded prediction → simple explanation built with one or two shortcuts → check → deeper dive → exercise in the real tool or on an explore page → explain-back graded on three criteria → one interleaved recall question.
 4. **Close (~3 min).** SRS due dates updated, reference card written (with a *Look it up* section for field-card items), three lines: what you can now do, what is due next time, one thing to try before then.
+5. **Graduation.** When every core concept has survived SRS box 3: walk the done-when checks, suggest one small real thing to build or do and one real person to teach it to out loud (both optional), then hold with weekly drills or deepen with `road-to-mastery`.
 
 ### Workspace layout
 
@@ -91,6 +92,7 @@ A hybrid of two things:
 | — | Challenge design rules: hidden assumption / edge case / counter-intuitive twist, "step sideways not down" |
 | — | Phase 3: top-performer mental models (graded by evidence), guided novel application, reflective synthesis |
 | Spacing mentioned as principle | Spacing implemented: every card's recall questions enter `RECALL.md` on a six-box schedule, asked from memory at session start |
+| — | Governing principles: 2–4 sourced rules that hold across the domain, each with its limits, linked to the skills that rest on them |
 | Zone of proximal development from records | `SKILL-MAP.md`: skills with prerequisites and evidence-backed levels; worked → faded → challenge ladder up to the bench and the field |
 | — | Conversation mode for agents without a filesystem |
 | — | Language rule: mirror the user's language, switch when they switch |
@@ -102,7 +104,7 @@ Everything in `teach` that mattered is kept: never trust parametric knowledge, c
 ```
 MISSION.md            why you're doing this
 BASELINE.md           where you stand and how you think
-SKILL-MAP.md          the mission as skills: prerequisites, level, rung reached, evidence, next
+SKILL-MAP.md          governing principles, then the mission as skills: prerequisites, level, rung reached, evidence, next
 RECALL.md             spaced-recall queue for every card's recall questions
 RESOURCES.md          trusted sources, mental-model sources, communities
 GLOSSARY.md           canonical terms and transferable principles

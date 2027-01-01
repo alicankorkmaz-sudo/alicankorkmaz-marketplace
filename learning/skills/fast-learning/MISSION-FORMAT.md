@@ -26,7 +26,7 @@ Be able to {do Y — a verb phrase a colleague could watch you perform}.
 - **Outcome is a verb, not a noun.** "Deploy a Django app to Fly.io with Postgres" beats "learn Django". If the user says "understand X", ask what they will do with X and write that.
 - **Understanding is allowed when it is observable.** Sometimes understanding is the goal (follow a design review, talk to a specialist). Write it as something a colleague could check: "explain how X works to a colleague in two minutes", "read a Y and spot Z".
 - **The outcome is the pruning test.** A concept the outcome doesn't need is pruned or goes on a field card. A vague outcome prunes nothing, so sharpen it before building the map.
-- **Done-when checks are the graduation test.** Three to five, each observable. Graduation walks this list.
+- **Done-when checks are the graduation test.** Three to five, each observable. Graduation walks this list. The build and teach suggestions made at graduation are optional and never become checks here.
 - **Out of scope names the big areas you are not entering.** Individual concepts that were pruned live in `SYLLABUS.md`.
 - **No dates here.** If the user mentions one (an interview, a first day), it goes in `NOTES.md` as context for pace.
 - **Revise only with the user.** When the outcome moves, rewrite this file and re-sort the Pareto map in `SYLLABUS.md`.

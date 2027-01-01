@@ -19,7 +19,7 @@ One topic, one directory. Resolve the workspace root (*Topics* below) before rea
 
 - `MISSION.md` — *why* the user wants this. Grounds every decision. Format: [MISSION-FORMAT.md](./MISSION-FORMAT.md).
 - `BASELINE.md` — the result of Phase 1 diagnosis: current level, strengths, gaps, thinking style. Rewritten when the picture changes. Format: [BASELINE-FORMAT.md](./BASELINE-FORMAT.md).
-- `SKILL-MAP.md` — the mission broken into 8–20 skills with prerequisites, the user's level on each (unseen · knowledge · guided · independent · transfer) with evidence, and the next one to three nodes. The zone of proximal development is read from here. Format: [SKILL-MAP-FORMAT.md](./SKILL-MAP-FORMAT.md).
+- `SKILL-MAP.md` — the domain's 2–4 governing principles, then the mission broken into 8–20 skills with the principle each rests on, prerequisites, the user's level on each (unseen · knowledge · guided · independent · transfer) with evidence, and the next one to three nodes. The zone of proximal development is read from here. Format: [SKILL-MAP-FORMAT.md](./SKILL-MAP-FORMAT.md).
 - `RECALL.md` — spaced-recall queue: every recall question from the cards with its box and due date, so older questions come back on schedule. Format: [RECALL-FORMAT.md](./RECALL-FORMAT.md).
 - `RESOURCES.md` — trusted knowledge sources and communities. Format: [RESOURCES-FORMAT.md](./RESOURCES-FORMAT.md).
 - `GLOSSARY.md` — canonical vocabulary. Format: [GLOSSARY-FORMAT.md](./GLOSSARY-FORMAT.md).
@@ -66,6 +66,8 @@ Two asymmetries drive the design of every session:
 - **For knowledge acquisition, difficulty is the enemy.** It eats working memory. Explain cleanly, briefly, with citations, using the shortcuts in [SHORTCUTS.md](./SHORTCUTS.md). A learner new to a skill learns more from a worked example than from a problem.
 - **For skill acquisition, difficulty is the tool.** Effortful retrieval, hidden assumptions, edge cases and counter-intuitive twists are what build durable ability, once the learner has a schema to struggle with.
 
+Governing principles and practice support each other: a principle shows why a method works and when to choose it, and using the method gives the principle its meaning. Principles never replace the methods or the ladder.
+
 Watch for the **fluency illusion**: in-the-moment recall feels like mastery but decays fast. Optimise for storage strength using retrieval practice, spacing across sessions, and (for skills only) interleaving related topics.
 
 Mastery is not a state you reach inside this workspace. It is validated in the field. Your job is to get the user field-ready and point them at the field, which is why challenges climb from paper to the bench to real work.
@@ -76,8 +78,8 @@ Every session runs through the same spine. Which phase dominates depends on wher
 
 ### Session start (every session)
 
-1. Resolve the root (*Topics*). Read `LEARNER.md` if present, then `MISSION.md`, `BASELINE.md`, `SKILL-MAP.md`, `RECALL.md`, `NOTES.md`, the latest 3–5 learning records, and the latest reference card. Older workspace without `RECALL.md` or `SKILL-MAP.md`: seed or build them now, per their format files.
-2. Ask the **recall questions due today** in `RECALL.md`, one at a time, from memory, before anything else. This is spaced retrieval; it is the most valuable minute of the session. Grade each and update `RECALL.md` per its box rules.
+1. Resolve the root (*Topics*). Read `LEARNER.md` if present, then `MISSION.md`, `BASELINE.md`, `SKILL-MAP.md`, `RECALL.md`, `NOTES.md`, the latest 3–5 learning records, and the latest reference card. Older workspace without `RECALL.md` or `SKILL-MAP.md`: seed or build them now, per their format files. A `SKILL-MAP.md` without governing principles still works: use it as it is, and add them after step 2.
+2. Ask the **recall questions due today** in `RECALL.md`, one at a time, from memory, before anything else. This is spaced retrieval; it is the most valuable minute of the session. Grade each and update `RECALL.md` per its box rules. Governing principles you are about to add or show wait until these are answered: they can give the answers away.
 3. Read the zone of proximal development off the *Next* section of `SKILL-MAP.md`, adjusted by today's recall results: challenging *just enough*.
 4. Tell the user in two sentences what today's session will do.
 
@@ -92,7 +94,8 @@ Run this in full in the first session; rerun a compressed version whenever the m
 - Ask **1–2 diagnostic questions**, one per message, designed to reveal both what they know and *how they think* — one that probes conceptual understanding, one that probes reasoning under uncertainty. Prefer open, scenario-shaped questions over definitions.
 - Ask them to narrate how they arrived at their answer, not just the answer.
 - Summarise their baseline: strengths, gaps, thinking style, likely misconceptions. Write it to `BASELINE.md`. Write a learning record for any prior knowledge they disclosed and any misconception you spotted.
-- Break the mission into skills and write `SKILL-MAP.md`: prerequisites, a level per node from the diagnosis evidence, and the first *Next* nodes. Show it in six lines and let the user correct it.
+- Name the domain's **2–4 governing principles**: each tells the user what to do (an instruction, not a fact), holds across the domain, and says where it stops applying. Take them from `RESOURCES.md` (find the source first if it isn't there), never from memory alone; one whose source you couldn't open is marked *unchecked*. Don't show or hint at them before the diagnostic questions are answered: they would distort the baseline.
+- Break the mission into skills and write `SKILL-MAP.md`: the principles first, then the nodes with the principle each rests on, prerequisites, a level per node from the diagnosis evidence, and the first *Next* nodes. Show each principle in one line with its limit, then the map in six, and let the user correct them.
 - Do not flatter. A baseline that overstates the user's level sabotages the zone of proximal development for every following session.
 
 ### Phase 2 — Adaptive Challenge Loop
@@ -128,7 +131,7 @@ State the challenge as a practitioner would encounter it, not as a textbook exer
 
 - **(a) Reasoning feedback.** Specific and constructive, about the *process*: what they noticed, what they missed, where the reasoning was sound even if the answer was wrong, and where it was lucky even if the answer was right.
 - **(b) Expert solutions — at least two different approaches.** Not two phrasings of one approach: genuinely different routes an expert might take, with the trade-offs between them. Cite sources where a claim is non-obvious.
-- **(c) Transferable principle.** Ask first: "What is the general rule here, and where else would it apply?" Let the user put it in their own words. Then confirm, sharpen or correct it, give it its canonical name, and add one other context where it applies. Add it to the glossary if the user can now use it correctly.
+- **(c) Transferable principle.** Ask first: "What is the general rule here, and where else would it apply?" Let the user put it in their own words. Then confirm, sharpen or correct it, give it its canonical name, and add one other context where it applies. Where it is a case of a governing principle in `SKILL-MAP.md`, say which one; where none fits, don't force it. Add it to the glossary if the user can now use it correctly.
 
 Append attempt and feedback to the challenge file. Write a learning record if the cycle produced decision-grade insight (a demonstrated skill, a corrected misconception, a disclosed strength).
 

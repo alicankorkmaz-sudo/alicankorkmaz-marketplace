@@ -33,7 +33,7 @@ _Contains_: {hidden assumption | edge case | counter-intuitive twist — name wh
 
 ### (c) Transferable principle
 User's version: {the rule in their own words, verbatim}
-Refined: {confirmed, sharpened or corrected; canonical name; one other context where it applies}
+Refined: {confirmed, sharpened or corrected; canonical name; one other context where it applies; the governing principle in SKILL-MAP.md it is a case of, if one fits}
 
 ## Calibration
 {climb a rung | step up | step sideways | drop a rung | hold} — {one line of reasoning} · SKILL-MAP #{n}: {old level} → {new level}

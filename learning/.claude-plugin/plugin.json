@@ -1,6 +1,6 @@
 {
   "name": "learning",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Two stateful learning skills for coding agents, same workspace model, opposite optimisation: fast-learning (the essential core of a topic, fast and retained: placement test, Pareto pruning, learning-science shortcuts, retrieval checks, spaced-retrieval queue, graded explain-backs, user-set pace) and road-to-mastery (depth-first mentorship to expertise: diagnosis, skill map, worked-example-to-field challenge ladder, multi-approach expert feedback, elite mental models, spaced recall).",
   "author": {
     "name": "Alican Korkmaz",

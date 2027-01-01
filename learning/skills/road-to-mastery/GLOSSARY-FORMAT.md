@@ -25,7 +25,7 @@ _First met in_: challenges/NNNN
 ## Rules
 
 - **Add a term only when the user can use it correctly.** The glossary records compressed knowledge; it is not a dictionary to learn from.
-- **Principles get their own section.** The transferable principles surfaced in Phase 2 feedback (c) accumulate here; Phase 3 synthesis draws on this section.
+- **Principles get their own section.** The transferable principles surfaced in Phase 2 feedback (c) accumulate here; Phase 3 synthesis draws on this section. The domain's governing principles live in `SKILL-MAP.md`; don't copy them here.
 - **Be opinionated.** Pick the best word; list the rest as aliases to avoid.
 - **Keep definitions tight.** One or two sentences.
 - **Use the glossary's own terms inside definitions.**

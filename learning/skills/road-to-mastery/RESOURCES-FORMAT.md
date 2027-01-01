@@ -1,6 +1,6 @@
 # RESOURCES.md Format
 
-`RESOURCES.md` is the curated set of trusted sources for this topic. Knowledge blocks and expert solutions draw from here, not from parametric guesses. Wisdom comes from the communities listed here. Phase 3 mental models are sourced here too.
+`RESOURCES.md` is the curated set of trusted sources for this topic. Knowledge blocks and expert solutions draw from here, not from parametric guesses. Wisdom comes from the communities listed here. The governing principles in `SKILL-MAP.md` and the Phase 3 mental models are sourced here too.
 
 ## Structure
 
