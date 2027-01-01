@@ -1,6 +1,6 @@
 # Evals
 
-21 cases for the two skills: triggering (fast-learning, road-to-mastery or neither, Turkish and English, with and without a date) and behaviour (recall first at session start, one question per message, untaught facts supplied with the challenge, curriculum debt vs gap, safety before hands-on, no shared root, governing principles on the skill map after the diagnosis, build and teach suggestions at graduation). Cases are tagged `train` or `test` so a skill-text change can be checked for overfitting.
+22 cases for the two skills: triggering (fast-learning, road-to-mastery or neither, Turkish and English, with and without a date) and behaviour (recall first at session start, one question per message, untaught facts supplied with the challenge, curriculum debt vs gap, safety before hands-on, no shared root, governing principles held back while a diagnostic question is open and put on the skill map after the diagnosis, build and teach suggestions at graduation). Cases are tagged `train` or `test` so a skill-text change can be checked for overfitting.
 
 Run from `learning/`:
 

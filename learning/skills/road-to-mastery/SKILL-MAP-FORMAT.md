@@ -18,7 +18,7 @@ _Updated {YYYY-MM-DD} · Levels: unseen · knowledge · guided · independent ·
 | # | Skill | Principle | Needs | Mission | Level | Rung reached | Evidence |
 |---|---|---|---|---|---|---|---|
 | 1 | {skill, as a verb phrase} | P1 | — | {which "mastery looks like" bullet} | independent | bench | challenges/0004, LR-0006 |
-| 2 | {skill} | P1, P2 | 1 | {…} | guided | faded | challenges/0005 |
+| 2 | {skill} | P2 | 1 | {…} | guided | faded | challenges/0005 |
 | 3 | {skill} | none | 1, 2 | {…} | unseen | — | — |
 
 ## Next (zone of proximal development)
@@ -37,7 +37,7 @@ _Updated {YYYY-MM-DD} · Levels: unseen · knowledge · guided · independent ·
 
 - **Two to four governing principles, first.** Each tells the user what to do and holds across the domain: "learn the other side's alternatives before you make an offer", not the fact behind it ("the side with better alternatives has more power"), not a topic ("bargaining power"), and not a rule for one skill.
 - **Sourced and bounded.** Every principle names the `RESOURCES.md` entry it comes from, never memory alone, and says where it stops applying. If you couldn't open the source to check it, add `(unchecked)` after the source, say so when you show it, and check it when you can. One you can't source stays off the map and goes under *Gaps* in `RESOURCES.md`.
-- **Every node links to a principle, or says `none`.** A node that honestly rests on none (a safety rule, a convention to memorise) is fine; a forced link teaches something false.
+- **Every node links to exactly one principle, or says `none`.** The cell holds one ID defined above, never two: where several apply, pick the single best fit. A node that honestly rests on none (a safety rule, a convention to memorise) is fine; a forced link teaches something false.
 - **Principles don't replace methods or practice.** Being able to state a principle raises no level; levels come from the skill's own evidence.
 - **Show principles only after the diagnostic questions are answered**, and after any recall due that session. Seen earlier, they distort the baseline or give answers away.
 - **Skills are verb phrases.** "Diagnose a dead series circuit with a multimeter", not "series circuits".

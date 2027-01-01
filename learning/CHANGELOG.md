@@ -10,9 +10,9 @@ Before 0.2.0 the two skills shipped as separate plugins, `fast-learning` (0.1.0)
 ## [0.6.0] - 2027-01-01
 
 ### Added
-- `road-to-mastery`: `SKILL-MAP.md` starts with the domain's 2–4 **governing principles**. Each tells the learner what to do, names its source in `RESOURCES.md` (marked *unchecked* if the mentor couldn't open it) and says where it stops applying. Every skill node links to a principle or says `none`. They are shown only after the diagnostic questions, and the user's own transferable principle (feedback step 4c) is tied back to them where one fits.
+- `road-to-mastery`: `SKILL-MAP.md` starts with the domain's 2–4 **governing principles**. Each tells the learner what to do, names its source in `RESOURCES.md` (marked *unchecked* if the mentor couldn't open it) and says where it stops applying. Every skill node links to exactly one principle, the best fit, or says `none`. They are shown only after the diagnostic questions, and the user's own transferable principle (feedback step 4c) is tied back to them where one fits.
 - `fast-learning`: graduation suggests one small real thing to build or do with the topic and one real person to teach it to out loud. Both are optional: they don't gate graduation, and a no is accepted.
-- `evals/`: two cases, `rtm-principles-after-diagnosis` and `fast-graduation-build-and-teach`.
+- `evals/`: three cases, `rtm-no-principles-while-diagnosing`, `rtm-principles-after-diagnosis` and `fast-graduation-build-and-teach`.
 
 ### Migration
 - Existing workspaces keep working. A `SKILL-MAP.md` without governing principles is used as it is; `road-to-mastery` adds them after the recall questions of the next session and shows them to the user. Levels, rungs and evidence don't change.
